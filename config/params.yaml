@@ -1,0 +1,5 @@
+figure8_node:
+  ros__parameters:
+    linear_velocity: 2.0
+    angular_velocity: 1.0
+    publish_period: 0.05
